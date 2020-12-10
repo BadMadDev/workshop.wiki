@@ -1,5 +1,4 @@
-![Image](https://github.com/BadMadDev/workshop/blob/develop/img/docker-logo.jpeg)
-### Willkommen zum  Workshop!
+![Image](https://github.com/BadMadDev/workshop/blob/develop/img/docker-logo.jpeg) ### Willkommen zum  Workshop!
 
 ### Willkommen zum ![Image](https://github.com/BadMadDev/workshop/blob/develop/img/docker-logo.jpeg) Workshop!
 [Präsentation zum Download](https://github.com/BadMadDev/workshop/raw/develop/docs/Docker%20Workshop.de.pptx)
