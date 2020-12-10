@@ -1,6 +1,6 @@
 ### Willkommen zum Docker Workshop!
 
-[Präsentation](https://github.com/BadMadDev/workshop/blob/develop/docs/Docker%20Workshop.de.pptx) zum Download
+[Präsentation](https://github.com/BadMadDev/workshop/raw/develop/docs/Docker%20Workshop.de.pptx) zum Download
 
 Nach ein wenig Theorie zum Thema Docker und Container beginnen wir mit der ****Installation von Docker Desktop****.
 
