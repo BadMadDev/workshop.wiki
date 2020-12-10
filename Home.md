@@ -1,4 +1,5 @@
 ### Willkommen zum Docker Workshop!
 
-Wir beginnen wir mit der ****Installation von Docker Desktop****.
-Die ersten Schritte und Anweisungen sind [hier](https://github.com/BadMadDev/workshop/wiki/Erste-Schritte) aufgeführt.
+Nach ein wenig Theorie zum Thema Docker und Container beginnen wir mit der ****Installation von Docker Desktop****.
+Die Präsentation ist zu finden unter: 
+Zu den ersten Schritten und Anweisungen geht es [hier](https://github.com/BadMadDev/workshop/wiki/Erste-Schritte).
