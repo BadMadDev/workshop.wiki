@@ -1,1 +1,1 @@
-Welcome to the workshop wiki!
+Willkommen zum Docker Workshop!
