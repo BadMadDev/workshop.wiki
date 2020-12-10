@@ -1,4 +1,3 @@
-# Erste Schritte
 ## Installation von Docker Desktop unter Windows
 ### Systemvoraussetzungen
 * Windows 10 64-bit: Pro, Enterprise oder Education (Build 16299 oder höher).
