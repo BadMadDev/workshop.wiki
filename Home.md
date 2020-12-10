@@ -1,4 +1,4 @@
-### Willkommen zum Docker Workshop!
+### Willkommen zum https://github.com/BadMadDev/workshop/blob/develop/img/docker-logo.jpeg Workshop!
 
 [Präsentation zum Download](https://github.com/BadMadDev/workshop/raw/develop/docs/Docker%20Workshop.de.pptx)
 
